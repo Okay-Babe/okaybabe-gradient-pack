@@ -21,7 +21,7 @@
 
 <br>
 
-A free, MIT-licensed gradient + texture + shader pack from [the okaybabe studio](https://okaybabe.com). Drop them into Sketch, Figma, your CSS, your Tailwind config, your Three.js scene, or your next pitch deck.
+A free, MIT-licensed gradient + texture + shader pack from [okaybabe](https://okaybabe.com). Drop them into Sketch, Figma, your CSS, your Tailwind config, your Three.js scene, or your next pitch deck.
 
 <br>
 
@@ -253,11 +253,11 @@ pnpm build:packs   # generate all download formats → dist/downloads/
 </td>
 <td valign="middle">
 
-### [the okaybabe studio](https://okaybabe.com)
+### [okaybabe](https://okaybabe.com)
 
-<sub>the design studio that ships end-to-end.</sub>
+<sub>Be the business customers choose first.</sub>
 
-We design, build, host, and rank a small number of custom sites a year. This pack is part of how we share back. Free, MIT, no attribution required. Use it anywhere, including in things you ship to your customers.
+We build it, host it, watch it, run your reviews, and do the work that helps you get found. This pack is part of how we share back. Free, MIT, no attribution required. Use it anywhere, including in things you ship to your customers.
 
 [**okaybabe.com**](https://okaybabe.com) · [**Companion: @okaybabe/shaders**](https://github.com/Okay-Babe/okaybabe-shaders)
 
